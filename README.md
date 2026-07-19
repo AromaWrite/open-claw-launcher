@@ -112,3 +112,9 @@ open claw GUI/
 ---
 
 *Made with ❤️ for OpenClaw users who prefer clicking over typing~*
+续：
+  本程序（我也不知道算不算程序）全程依靠codex和openclaw，前者负责代码部分后者负责github发布，作为一个大三的艺术生我对于编程的知识仅限于初三那年豪之意志爆发学习了两个月的html
+  但是也是这份豪之意志让我敢于发布这份按理来说对于程序员毫无作用的简易小程序，我想了想应该能看到的人用不上，用的上的人（真的存在吗）
+  总而言之言而总之，感谢codex，感谢openclaw，感谢祖国，感谢人民
+  还是稍微希望有人能看到这句话的，嘻嘻
+  再见
