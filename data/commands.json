@@ -1,0 +1,291 @@
+{
+  "🚀 设置与初始化": [
+    {
+      "name": "setup",
+      "title": "初始化配置和工作区",
+      "command": "openclaw setup"
+    },
+    {
+      "name": "onboard",
+      "title": "首次引导配置",
+      "command": "openclaw onboard"
+    },
+    {
+      "name": "configure",
+      "title": "修改已有配置",
+      "command": "openclaw configure"
+    },
+    {
+      "name": "config get",
+      "title": "读取配置",
+      "command": "openclaw config get"
+    },
+    {
+      "name": "config set",
+      "title": "修改配置",
+      "command": "openclaw config set"
+    },
+    {
+      "name": "config unset",
+      "title": "删除配置",
+      "command": "openclaw config unset"
+    },
+    {
+      "name": "init",
+      "title": "生成默认工作区",
+      "command": "openclaw init"
+    },
+    {
+      "name": "doctor",
+      "title": "诊断并修复配置",
+      "command": "openclaw doctor"
+    }
+  ],
+
+  "🔌 Gateway": [
+    {
+      "name": "start",
+      "title": "启动 Gateway",
+      "command": "openclaw gateway start"
+    },
+    {
+      "name": "stop",
+      "title": "停止 Gateway",
+      "command": "openclaw gateway stop"
+    },
+    {
+      "name": "restart",
+      "title": "重启 Gateway",
+      "command": "openclaw gateway restart"
+    },
+    {
+      "name": "status",
+      "title": "查看 Gateway 状态",
+      "command": "openclaw gateway status"
+    },
+    {
+      "name": "run",
+      "title": "前台运行 Gateway",
+      "command": "openclaw gateway run"
+    },
+    {
+      "name": "dashboard",
+      "title": "打开 Dashboard",
+      "command": "openclaw dashboard"
+    },
+    {
+      "name": "logs",
+      "title": "查看 Gateway 日志",
+      "command": "openclaw logs"
+    }
+  ],
+
+  "📊 状态与诊断": [
+    {
+      "name": "status",
+      "title": "系统状态",
+      "command": "openclaw status"
+    },
+    {
+      "name": "health",
+      "title": "健康检查",
+      "command": "openclaw health"
+    },
+    {
+      "name": "sessions",
+      "title": "查看会话",
+      "command": "openclaw sessions"
+    },
+    {
+      "name": "security audit",
+      "title": "安全审计",
+      "command": "openclaw security audit"
+    }
+  ],
+
+  "📨 Channels": [
+    {
+      "name": "list",
+      "title": "查看通道",
+      "command": "openclaw channels list"
+    },
+    {
+      "name": "add",
+      "title": "添加通道",
+      "command": "openclaw channels add"
+    },
+    {
+      "name": "remove",
+      "title": "删除通道",
+      "command": "openclaw channels remove"
+    },
+    {
+      "name": "login",
+      "title": "登录通道",
+      "command": "openclaw channels login"
+    },
+    {
+      "name": "logout",
+      "title": "退出通道",
+      "command": "openclaw channels logout"
+    }
+  ],
+
+  "🤖 Agents": [
+    {
+      "name": "agent",
+      "title": "单次调用智能体",
+      "command": "openclaw agent"
+    },
+    {
+      "name": "list",
+      "title": "查看所有智能体",
+      "command": "openclaw agents list"
+    },
+    {
+      "name": "add",
+      "title": "创建智能体",
+      "command": "openclaw agents add"
+    },
+    {
+      "name": "delete",
+      "title": "删除智能体",
+      "command": "openclaw agents delete"
+    }
+  ],
+
+  "🧩 Skills & Plugins": [
+    {
+      "name": "skill list",
+      "title": "查看技能",
+      "command": "openclaw skills list"
+    },
+    {
+      "name": "skill add",
+      "title": "安装技能",
+      "command": "openclaw skills add"
+    },
+    {
+      "name": "plugins list",
+      "title": "查看插件",
+      "command": "openclaw plugins list"
+    },
+    {
+      "name": "plugins install",
+      "title": "安装插件",
+      "command": "openclaw plugins install"
+    },
+    {
+      "name": "plugins enable",
+      "title": "启用插件",
+      "command": "openclaw plugins enable"
+    },
+    {
+      "name": "plugins disable",
+      "title": "禁用插件",
+      "command": "openclaw plugins disable"
+    }
+  ],
+
+  "🧠 Models": [
+    {
+      "name": "status",
+      "title": "模型状态",
+      "command": "openclaw models status"
+    },
+    {
+      "name": "list",
+      "title": "查看模型",
+      "command": "openclaw models list"
+    },
+    {
+      "name": "set",
+      "title": "设置默认模型",
+      "command": "openclaw models set"
+    },
+    {
+      "name": "infer model",
+      "title": "文本推理",
+      "command": "openclaw infer model run"
+    },
+    {
+      "name": "infer image",
+      "title": "生成图片",
+      "command": "openclaw infer image generate"
+    },
+    {
+      "name": "infer tts",
+      "title": "文本转语音",
+      "command": "openclaw infer tts convert"
+    },
+    {
+      "name": "infer web",
+      "title": "网页搜索",
+      "command": "openclaw infer web search"
+    }
+  ],
+
+  "🧠 Memory": [
+    {
+      "name": "status",
+      "title": "查看记忆状态",
+      "command": "openclaw memory status"
+    },
+    {
+      "name": "index",
+      "title": "重建记忆索引",
+      "command": "openclaw memory index"
+    },
+    {
+      "name": "search",
+      "title": "搜索记忆",
+      "command": "openclaw memory search"
+    }
+  ],
+
+  "🌐 Browser": [
+    {
+      "name": "status",
+      "title": "浏览器状态",
+      "command": "openclaw browser status"
+    },
+    {
+      "name": "start",
+      "title": "启动浏览器",
+      "command": "openclaw browser start"
+    },
+    {
+      "name": "stop",
+      "title": "停止浏览器",
+      "command": "openclaw browser stop"
+    },
+    {
+      "name": "open",
+      "title": "打开网址",
+      "command": "openclaw browser open"
+    },
+    {
+      "name": "screenshot",
+      "title": "浏览器截图",
+      "command": "openclaw browser screenshot"
+    }
+  ],
+
+  "⚙️ Config": [
+    {
+      "name": "list",
+      "title": "查看全部配置",
+      "command": "openclaw config list"
+    },
+    {
+      "name": "get",
+      "title": "读取配置项",
+      "command": "openclaw config get"
+    },
+    {
+      "name": "set",
+      "title": "修改配置项",
+      "command": "openclaw config set"
+    }
+  ]
+}
