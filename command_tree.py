@@ -34,7 +34,6 @@ class CommandTree:
             parent = QTreeWidgetItem()
 
             parent.setText(0, category)
-            parent.setFirstColumnSpanned(True)
 
             font = parent.font(0)
             font.setBold(True)

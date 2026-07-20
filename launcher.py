@@ -84,19 +84,20 @@ class OpenClawLauncher(QMainWindow):
         ])
 
 
-        # 固定列宽
+        # 两列总宽度控制在 330px，塞进左侧面板（约 343px）
+        # 这样永远不会需要水平滚动，彻底消灭跳转
         self.tree.setColumnWidth(
             0,
-            220
+            180
         )
 
         self.tree.setColumnWidth(
             1,
-            400
+            150
         )
 
 
-        # 防止点击后自动调整
+        # 禁止用户拖拽调整列宽
         header = self.tree.header()
 
         header.setStretchLastSection(False)
@@ -269,18 +270,6 @@ class OpenClawLauncher(QMainWindow):
             )
 
 
-        # 强制保持列宽
-        self.tree.setColumnWidth(
-            0,
-            220
-        )
-
-        self.tree.setColumnWidth(
-            1,
-            400
-        )
-
-
 
     # ==========================
     # 复制
@@ -322,3 +311,4 @@ class OpenClawLauncher(QMainWindow):
         self.executor.execute(
             command
         )
+
